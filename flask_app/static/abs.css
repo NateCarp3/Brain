@@ -330,10 +330,12 @@ img {
     transform: translate(-50px);
 }
 .buymodel{
-    transform: translate(0px, 35px);
+    display: flex;
+    align-items: center;
 }
 .aboutus {
-    transform: translate(0px, 35px)
+    display: flex;
+    align-items: center;
 }
 .undernav {
     display: flex;

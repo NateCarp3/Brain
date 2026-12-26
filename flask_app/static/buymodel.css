@@ -85,10 +85,12 @@ body {
     padding: 7px;
 }
 .buymodel{
-    transform: translate(0px, 35px);
+    display: flex;
+    align-items: center;
 }
 .aboutus {
-    transform: translate(0px, 35px)
+    display: flex;
+    align-items: center;
 }
 .lab {
     font-family: "Lucida Console", "Courier New", monospace;

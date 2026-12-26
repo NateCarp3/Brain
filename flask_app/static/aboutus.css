@@ -243,10 +243,12 @@ h4 {
     padding: 7px;
 }
 .buymodel{
-    transform: translate(0px, 35px);
+    display: flex;
+    align-items: center;
 }
 .aboutus {
-    transform: translate(0px, 35px)
+    display: flex;
+    align-items: center;
 }
 .here {
     color: blanchedalmond;
